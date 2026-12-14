@@ -1,15 +1,13 @@
-<a href="https://vezvision.com/en/">
+<a href="https://vezvision.com">
   <img alt="VEZvision – Digital solutions from strategy to delivery. Websites, online stores, apps and AI automation for businesses, designed, built and supported by one team." src="assets/hero-banner.png" width="100%">
 </a>
 
 <br>
 
 <p align="center">
-  <a href="https://vezvision.com/en/"><img alt="Visit vezvision.com" src="assets/link-site.png" height="47"></a>
+  <a href="https://vezvision.com"><img alt="Website" src="assets/button-website.png" height="47"></a>
   &nbsp;
   <a href="https://vezvision.com/en/contact/"><img alt="Start a project" src="assets/link-contact.png" height="47"></a>
-  &nbsp;
-  <a href="https://vezvision.com/pl/"><img alt="Wersja polska" src="assets/link-pl.png" height="47"></a>
 </p>
 
 <br>
