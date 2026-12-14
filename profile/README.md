@@ -17,12 +17,12 @@
 <br>
 
 <a href="https://vezvision.com/en/services/">
-  <img alt="What we build: websites, e-commerce stores, web applications, business systems and CRM, process automation, AI solutions, mobile apps, UX/UI and product design, integrations and API, maintenance and growth, audits and consulting, SEO and conversion." src="assets/services.png" width="100%">
+  <img alt="What we build: websites, e-commerce stores, web applications, business systems and CRM, process automation, AI solutions, mobile apps, UX/UI and product design, integrations and API, maintenance and growth, audits and consulting, SEO and conversion." src="assets/services-grid.png" width="100%">
 </a>
 
 <br><br>
 
-<img alt="How we work: discovery, strategy, design, build, testing, launch and support." src="assets/process.png" width="100%">
+<img alt="How we work: discovery, strategy, design, build, testing, launch and support." src="assets/process-steps.png" width="100%">
 
 <br><br>
 
