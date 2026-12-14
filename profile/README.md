@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://vezvision.com"><img alt="Website" src="assets/website-button.png" height="47"></a>
   &nbsp;
-  <a href="https://vezvision.com/en/contact/"><img alt="Start a project" src="assets/link-contact.png" height="47"></a>
+  <a href="https://www.facebook.com/VEZvision/"><img alt="Facebook" src="assets/facebook-button.png" height="47"></a>
 </p>
 
 <br>
